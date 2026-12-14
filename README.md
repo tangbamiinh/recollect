@@ -66,6 +66,27 @@ python -m recollect --out build audit --model subq-savant-1.4
 python -m recollect --out build report
 ```
 
+## Dry run, no key
+
+The fixture is synthetic: 5 conversations, 8 memory entries, 3 prompt snapshots. It needs
+no API key, because the two local stages touch no network.
+
+```bash
+python3 tools/make_demo_snapshot.py
+python3 -m recollect --out build-demo collect examples/demo-snapshot.zip
+python3 -m recollect --out build-demo redact
+```
+
+```
+collect: 5 conv, 12 msgs, 8 memories, ~287 tokens, 3 snapshots
+redact: 2 redactions {'passwd_assign': 1, 'email': 1}
+```
+
+Expected outputs are committed under `examples/demo/` (`corpus.json`, `redaction.json`,
+`timeline.json`), so you can diff your run against a known good one. The fixture holds one
+entry per failure mode: a credential, an expired instruction, a fact the trace contradicts
+and a fact the trace never mentions. Only the `audit` stage needs a key.
+
 ## Measured results
 
 Two runs, one device, one snapshot, `subq-savant-1.4`. Nothing here is estimated by hand:

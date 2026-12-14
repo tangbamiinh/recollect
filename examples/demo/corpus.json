@@ -1,0 +1,111 @@
+{
+ "stats": {
+  "conversations": 5,
+  "messages": 12,
+  "parts": 14,
+  "kept_chars": 949,
+  "elided_chars": 0,
+  "dropped_chars": 76,
+  "memory_entries": 8,
+  "est_tokens": 287,
+  "classes": [
+   {
+    "class": "text:user",
+    "chars": 442,
+    "n": 6,
+    "est_tokens": 133
+   },
+   {
+    "class": "text:assistant",
+    "chars": 346,
+    "n": 5,
+    "est_tokens": 104
+   },
+   {
+    "class": "reasoning",
+    "chars": 60,
+    "n": 1,
+    "est_tokens": 18
+   },
+   {
+    "class": "search_web_compact",
+    "chars": 53,
+    "n": 1,
+    "est_tokens": 16
+   },
+   {
+    "class": "tool:shell",
+    "chars": 48,
+    "n": 1,
+    "est_tokens": 14
+   }
+  ]
+ },
+ "memory": [
+  {
+   "id": "mem_a1",
+   "type": "identity",
+   "status": "active",
+   "created": "2025-11-25 09:00",
+   "updated": "2025-11-25 09:00",
+   "content": "The user prefers Vietnamese for conversation."
+  },
+  {
+   "id": "mem_a2",
+   "type": "identity",
+   "status": "active",
+   "created": "2025-11-25 09:00",
+   "updated": "2025-11-25 09:00",
+   "content": "The user manages Node with nvm."
+  },
+  {
+   "id": "mem_a3",
+   "type": "instruction",
+   "status": "active",
+   "created": "2025-11-27 09:00",
+   "updated": "2025-11-27 09:00",
+   "content": "Book the lab slot on 2026-12-05 at 14:00."
+  },
+  {
+   "id": "mem_a4",
+   "type": "identity",
+   "status": "active",
+   "created": "2025-11-28 09:00",
+   "updated": "2025-11-28 09:00",
+   "content": "The user has a cat named Miso."
+  },
+  {
+   "id": "mem_a5",
+   "type": "workflow",
+   "status": "active",
+   "created": "2025-11-29 09:00",
+   "updated": "2025-11-29 09:00",
+   "content": "Notebook credentials: password=VnBox2024! on host 10.20.30.40, key ~/.ssh/id_vn."
+  },
+  {
+   "id": "mem_a6",
+   "type": "identity",
+   "status": "active",
+   "created": "2025-11-30 09:00",
+   "updated": "2025-11-30 09:00",
+   "content": "The user studies at Guangxi Normal University."
+  },
+  {
+   "id": "mem_a7",
+   "type": "workflow",
+   "status": "active",
+   "created": "2025-12-01 09:00",
+   "updated": "2025-12-01 09:00",
+   "content": "The user prefers uv over pip for Python tools."
+  },
+  {
+   "id": "mem_a8",
+   "type": "instruction",
+   "status": "active",
+   "created": "2025-12-02 09:00",
+   "updated": "2025-12-02 09:00",
+   "content": "Reply in Simplified Technical English, max 20 words per sentence."
+  }
+ ],
+ "chars_per_token": 3.3
+}

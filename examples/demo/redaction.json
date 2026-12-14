@@ -1,0 +1,9 @@
+{
+ "in_chars": 1285,
+ "out_chars": 1285,
+ "total": 2,
+ "by_kind": {
+  "passwd_assign": 1,
+  "email": 1
+ }
+}

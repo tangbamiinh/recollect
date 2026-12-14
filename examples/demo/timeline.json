@@ -1,0 +1,174 @@
+{
+ "snapshots": 3,
+ "distinct_entries": 8,
+ "entries": [
+  {
+   "key": "The user prefers Vietnamese for conversation.",
+   "type": "identity",
+   "timeline": [
+    {
+     "snapshot": 0,
+     "kind": "identity",
+     "dated": "2025-11-24"
+    },
+    {
+     "snapshot": 1,
+     "kind": "identity",
+     "dated": "2025-11-24"
+    },
+    {
+     "snapshot": 2,
+     "kind": "identity",
+     "dated": "2025-11-24"
+    }
+   ],
+   "snapshots": {
+    "count": 3,
+    "first": 1764205200000000,
+    "last": 1764637200000000
+   }
+  },
+  {
+   "key": "The user manages Node with nvm.",
+   "type": "identity",
+   "timeline": [
+    {
+     "snapshot": 0,
+     "kind": "identity",
+     "dated": "2025-11-24"
+    },
+    {
+     "snapshot": 1,
+     "kind": "identity",
+     "dated": "2025-11-24"
+    },
+    {
+     "snapshot": 2,
+     "kind": "identity",
+     "dated": "2025-11-24"
+    }
+   ],
+   "snapshots": {
+    "count": 3,
+    "first": 1764205200000000,
+    "last": 1764637200000000
+   }
+  },
+  {
+   "key": "Book the lab slot on 2026-12-05 at 14:00.",
+   "type": "instruction",
+   "timeline": [
+    {
+     "snapshot": 0,
+     "kind": "instruction",
+     "dated": "2025-11-24"
+    },
+    {
+     "snapshot": 1,
+     "kind": "instruction",
+     "dated": "2025-11-24"
+    },
+    {
+     "snapshot": 2,
+     "kind": "instruction",
+     "dated": "2025-11-24"
+    }
+   ],
+   "snapshots": {
+    "count": 3,
+    "first": 1764205200000000,
+    "last": 1764637200000000
+   }
+  },
+  {
+   "key": "The user has a cat named Miso.",
+   "type": "identity",
+   "timeline": [
+    {
+     "snapshot": 0,
+     "kind": "identity",
+     "dated": "2025-11-24"
+    },
+    {
+     "snapshot": 1,
+     "kind": "identity",
+     "dated": "2025-11-24"
+    }
+   ],
+   "snapshots": {
+    "count": 2,
+    "first": 1764378000000000,
+    "last": 1764637200000000
+   }
+  },
+  {
+   "key": "Notebook credentials: password=VnBox2024! on host 10.20.30.40, key ~/.ssh/id_vn.",
+   "type": "workflow",
+   "timeline": [
+    {
+     "snapshot": 0,
+     "kind": "workflow",
+     "dated": "2025-11-24"
+    },
+    {
+     "snapshot": 1,
+     "kind": "workflow",
+     "dated": "2025-11-24"
+    }
+   ],
+   "snapshots": {
+    "count": 2,
+    "first": 1764378000000000,
+    "last": 1764637200000000
+   }
+  },
+  {
+   "key": "The user studies at Guangxi Normal University.",
+   "type": "identity",
+   "timeline": [
+    {
+     "snapshot": 0,
+     "kind": "identity",
+     "dated": "2025-11-24"
+    }
+   ],
+   "snapshots": {
+    "count": 1,
+    "first": 1764637200000000,
+    "last": 1764637200000000
+   }
+  },
+  {
+   "key": "Reply in Simplified Technical English, max 20 words per sentence.",
+   "type": "instruction",
+   "timeline": [
+    {
+     "snapshot": 0,
+     "kind": "instruction",
+     "dated": "2025-11-24"
+    }
+   ],
+   "snapshots": {
+    "count": 1,
+    "first": 1764637200000000,
+    "last": 1764637200000000
+   }
+  },
+  {
+   "key": "The user prefers uv over pip for Python tools.",
+   "type": "workflow",
+   "timeline": [
+    {
+     "snapshot": 0,
+     "kind": "workflow",
+     "dated": "2025-11-24"
+    }
+   ],
+   "snapshots": {
+    "count": 1,
+    "first": 1764637200000000,
+    "last": 1764637200000000
+   }
+  }
+ ]
+}
