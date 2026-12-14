@@ -1,0 +1,54 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  demo:
+    name: demo pipeline reproduces
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Build the synthetic snapshot
+        run: python3 tools/make_demo_snapshot.py
+
+      - name: Run the local stages
+        run: |
+          python3 -m recollect --out build-demo collect examples/demo-snapshot.zip
+          python3 -m recollect --out build-demo redact
+
+      - name: Compare against the committed outputs
+        run: |
+          status=0
+          for f in corpus.json redaction.json timeline.json; do
+            if diff -u "examples/demo/$f" "build-demo/$f"; then
+              echo "ok  $f"
+            else
+              echo "::error file=examples/demo/$f::$f is stale; regenerate and commit"
+              status=1
+            fi
+          done
+          exit $status
+
+      - name: Check that the trace is scrubbed
+        run: |
+          if grep -qiE 'password=|ghp_[A-Za-z0-9]{20,}' build-demo/trace.scrubbed.md; then
+            echo "::error::credential text survived redact.py"
+            exit 1
+          fi
+          grep -c 'REDACTED' build-demo/trace.scrubbed.md
+
+      - name: Byte-compile the package
+        run: python3 -m compileall -q recollect tools
