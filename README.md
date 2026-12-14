@@ -1,5 +1,7 @@
 # recollect
 
+[![check](https://github.com/tangbamiinh/recollect/actions/workflows/check.yml/badge.svg)](https://github.com/tangbamiinh/recollect/actions/workflows/check.yml)
+
 Audit an AI assistant's long-term memory against the trace it was built from.
 
 A memory entry is a claim. `recollect` checks every claim against the full session
