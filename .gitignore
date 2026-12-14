@@ -1,0 +1,11 @@
+build/
+dist/
+*.zip
+.subq.env
+*.db
+*.scrubbed.md
+*.pyc
+__pycache__/
+*.egg-info/
+.venv/
+report.html

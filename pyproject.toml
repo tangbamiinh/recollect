@@ -1,0 +1,14 @@
+[project]
+name = "recollect"
+version = "0.1.0"
+description = "Audit an AI assistant's long-term memory against the trace it was built from"
+requires-python = ">=3.10"
+license = {text = "AGPL-3.0"}
+dependencies = []
+
+[project.scripts]
+recollect = "recollect.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
